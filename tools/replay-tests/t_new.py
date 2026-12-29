@@ -1,0 +1,27 @@
+from common import *
+res=[]
+def check(n,c,i=''):
+    res.append(bool(c)); print(('PASS ' if c else 'FAIL ')+n+(' '+str(i) if i!='' else ''),flush=True)
+with app() as (page,errors):
+    page.evaluate(DRIVE)
+    page.evaluate("T.round('classic',{seconds:20})"); page.evaluate("T.round('classic',{seconds:25})")
+    page.evaluate("FB.Menu.open('replays')"); page.wait_for_timeout(700)
+    check('replay of the day shown',page.locator('.rp-day .rp-item').count()==1 and 'replay of the day' in page.locator('.rp-day').inner_text().lower())
+    page.locator('.rp-list .rp-item').first.get_by_role('button',name='Export').click(); page.wait_for_timeout(600)
+    page.get_by_text('Share last 15 s').click(); page.wait_for_function("document.querySelector('.rp-chip') && /ready/.test(document.querySelector('.rp-chip').innerText)",timeout=40000)
+    check('share clip made',True,page.locator('.rp-chip').inner_text().replace('\n',' '))
+    with page.expect_download() as d: page.locator('.rp-chip').get_by_text('Save / share').click()
+    d.value.save_as('shots/share.webm'); import os; check('share clip file',os.path.getsize('shots/share.webm')>5000,os.path.getsize('shots/share.webm'))
+    page.locator('.rp-chip').get_by_text('✕').click()
+    page.get_by_role('button',name='Back',exact=True).last.click(); page.wait_for_timeout(300); page.get_by_role('button',name='Back',exact=True).last.click(); page.wait_for_timeout(500)
+    page.get_by_text('Slow-motion replay of each crash').click()
+    page.evaluate("FB.Menu.close()"); page.wait_for_timeout(300)
+    r=page.evaluate("T.round('classic',{seconds:25})"); page.wait_for_timeout(2500)
+    check('slow-motion crash replay opens by itself',page.locator('.rp-slowmo').count()==1,page.evaluate("game.gameState"))
+    check('at 0.25x',page.evaluate("document.querySelector('select[aria-label=\"Playback speed\"]').value")=='0.25')
+    page.wait_for_timeout(1500); page.screenshot(path='shots/slowmo.png')
+    t=page.locator('.rp-time').inner_text(); check('it plays',t.split('/')[0].strip()!='0:00.0',t)
+    page.get_by_role('button',name='Back',exact=True).last.click(); page.wait_for_timeout(300); page.get_by_role('button',name='Back',exact=True).last.click(); page.wait_for_timeout(500)
+    check('skip returns to game over',not page.evaluate("FB.Menu.isBlocked()"))
+    print([e for e in errors if 'Service Worker' not in e])
+print(sum(res),'/',len(res))

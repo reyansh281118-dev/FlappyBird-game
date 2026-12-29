@@ -1,0 +1,3 @@
+/* x-d.css - styles of one feature group (see docs/ARCHITECTURE.md) */
+.hx-lvl { cursor: crosshair; border-radius: 10px; width: 100%; } .hx-lvl:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; }
+.hx-code { margin: 0; padding: 10px; border-radius: 10px; background: #0b1020; color: #c9d7f5; font: 12px/1.4 ui-monospace, Menlo, monospace; overflow: auto; max-height: 260px; white-space: pre; } .hx-bad { color: var(--bad); }

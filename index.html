@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="theme-color" content="#4EC0CA">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Flappy Bird</title>
+<link rel="icon" href="assets/images/icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="assets/images/icon.png">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/settings.css">
+<link rel="stylesheet" href="css/menu.css">
+<link rel="stylesheet" href="css/replay.css">
+<link rel="stylesheet" href="css/hub.css">
+<link rel="stylesheet" href="css/x-a.css">
+<link rel="stylesheet" href="css/x-b.css">
+<link rel="stylesheet" href="css/x-c.css">
+<link rel="stylesheet" href="css/x-d.css">
+<link rel="stylesheet" href="css/x-e1.css">
+<link rel="stylesheet" href="css/x-e2.css">
+</head>
+<body>
+<canvas id="game" tabindex="0"></canvas>
+<div id="inset-probe"></div>
+<div id="splash"><img src="assets/images/gears.png" alt=""></div>
+<div id="overlay-root"></div>
+<div id="error" hidden></div>
+<script src="js/assets-data.js"></script>
+<script src="js/constants.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/assets.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/pipe.js"></script>
+<script src="js/game.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/input.js"></script>
+<script src="js/extras.js"></script>
+<script src="js/stats.js"></script>
+<script src="js/achievements.js"></script>
+<script src="js/skins.js"></script>
+<script src="js/modes.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/environment.js"></script>
+<script src="js/preview.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/juice.js"></script>
+<script src="js/shop.js"></script>
+<script src="js/bot.js"></script>
+<script src="js/prefs-migrate.js"></script>
+<script src="js/followbot.js"></script>
+<script src="js/views.js"></script>
+<script src="js/ghost.js"></script>
+<script src="js/ability.js"></script>
+<script src="js/gamepad.js"></script>
+<script src="js/card.js"></script>
+<script src="js/music.js"></script>
+<script src="js/android.js"></script>
+<script src="js/challenge.js"></script>
+<script src="js/clips.js"></script>
+<script src="js/story.js"></script>
+<script src="js/levels.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/replay/replay-events.js"></script>
+<script src="js/replay/replay-snapshots.js"></script>
+<script src="js/replay/replay-serializer.js"></script>
+<script src="js/replay/replay-validator.js"></script>
+<script src="js/replay/replay-storage.js"></script>
+<script src="js/replay/replay-analytics.js"></script>
+<script src="js/replay/replay-highlights.js"></script>
+<script src="js/replay/replay-camera.js"></script>
+<script src="js/replay/replay-engine.js"></script>
+<script src="js/replay/replay-player.js"></script>
+<script src="js/replay/replay-exporter.js"></script>
+<script src="js/replay/replay-race.js"></script>
+<script src="js/replay/replay-recorder.js"></script>
+<script src="js/replay/replay-ui.js"></script>
+<script src="js/i18n.js"></script>
+<script src="js/extensions.js"></script>
+<!-- FB.X expansion (see docs/ARCHITECTURE.md) -->
+<script src="js/x/core.js"></script>
+<script src="js/x/storage.js"></script>
+<script src="js/x/kit.js"></script>
+<script src="js/x/hooks.js"></script>
+<script src="js/x/physics.js"></script>
+<script src="js/x/physics-ui.js"></script>
+<script src="js/x/worldgen.js"></script>
+<script src="js/x/worldgen-ui.js"></script>
+<script src="js/x/weather.js"></script>
+<script src="js/x/weather-ui.js"></script>
+<script src="js/x/profiles.js"></script>
+<script src="js/x/ai.js"></script>
+<script src="js/x/ai-ui.js"></script>
+<script src="js/x/localmp.js"></script>
+<script src="js/x/localmp-ui.js"></script>
+<script src="js/x/tournament.js"></script>
+<script src="js/x/tournament-ui.js"></script>
+<script src="js/x/campaign.js"></script>
+<script src="js/x/campaign-ui.js"></script>
+<script src="js/x/challenges.js"></script>
+<script src="js/x/challenges-ui.js"></script>
+<script src="js/x/achv.js"></script>
+<script src="js/x/achv-ui.js"></script>
+<script src="js/x/birds.js"></script>
+<script src="js/x/birds-ui.js"></script>
+<script src="js/x/studio.js"></script>
+<script src="js/x/studio-ui.js"></script>
+<script src="js/x/replaystudio.js"></script>
+<script src="js/x/replaystudio-ui.js"></script>
+<script src="js/x/mods.js"></script>
+<script src="js/x/mods-ui.js"></script>
+<script src="js/x/audio.js"></script>
+<script src="js/x/audio-ui.js"></script>
+<script src="js/x/a11y.js"></script>
+<script src="js/x/a11y-ui.js"></script>
+<script src="js/x/controls.js"></script>
+<script src="js/x/controls-ui.js"></script>
+<script src="js/x/trainer.js"></script>
+<script src="js/x/trainer-ui.js"></script>
+<script src="js/x/profiles-ui.js"></script>
+<script src="js/x/records.js"></script>
+<script src="js/x/records-ui.js"></script>
+<script src="js/x/goals.js"></script>
+<script src="js/x/goals-ui.js"></script>
+<script src="js/x/coach.js"></script>
+<script src="js/x/coach-ui.js"></script>
+<script src="js/x/guide.js"></script>
+<script src="js/x/guide-ui.js"></script>
+<script src="js/x/looks.js"></script>
+<script src="js/x/looks-ui.js"></script>
+<script src="js/x/duel.js"></script>
+<script src="js/x/duel-play.js"></script>
+<script src="js/x/duel-ui.js"></script>
+<script src="js/x/l10n.js"></script>
+<script src="js/x/l10n-ui.js"></script>
+<script src="js/x/stats.js"></script>
+<script src="js/x/stats-ui.js"></script>
+<script src="js/x/savemgr-ui.js"></script>
+<script src="js/x/diag.js"></script>
+<script src="js/x/diag-ui.js"></script>
+<script src="js/x/tests.js"></script>
+<script src="js/x/integrate.js"></script>
+<script src="js/x/hub.js"></script>
+<script src="js/x/boot.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

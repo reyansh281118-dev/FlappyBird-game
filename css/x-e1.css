@@ -1,0 +1,16 @@
+/* x-e1.css - styles of one feature group (see docs/ARCHITECTURE.md) */
+.hx-sw2 { display: inline-block; padding: 2px 8px; border-radius: 6px; font-weight: 700; border: 1px solid var(--line); }
+.hx-kpi { display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 2px solid var(--line); border-radius: 12px; background: #141d33; min-width: 0; } .hx-kpi strong { font-size: 20px; color: var(--acc); overflow-wrap: anywhere; }
+.hx-bird { display: inline-grid; place-items: center; flex: 0 0 auto; border-radius: 12px; background: #101a30; } .hx-bird canvas { display: block; image-rendering: pixelated; }
+.hx-bcard { position: relative; border: 2px solid var(--line); border-radius: 14px; background: #141d33; min-width: 0; } .hx-bcard.on { border-color: var(--acc); } .hx-bcard.locked .hx-bird { opacity: .45; filter: grayscale(.8); }
+.hx-bopen { display: flex; flex-direction: column; align-items: center; gap: 4px; width: 100%; padding: 10px 6px; background: transparent; border: 0; color: inherit; font: inherit; cursor: pointer; min-height: 44px; min-width: 0; overflow-wrap: anywhere; text-align: center; } .hx-bopen:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; border-radius: 12px; }
+.hx-bcard .hx-star { position: absolute; top: 2px; right: 2px; }
+.hx-col { display: flex; flex-direction: column; gap: 10px; }
+.hx-dot-colour {
+  display: inline-block;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  vertical-align: -1px;
+  border: 2px solid rgba(255, 255, 255, 0.5);
+}

@@ -1,0 +1,7 @@
+/* x-a.css - styles of one feature group (see docs/ARCHITECTURE.md) */
+.hx-swatch { display: block; height: 34px; border-radius: 8px; border: 1px solid #3a4e7e; margin-bottom: 6px; }
+.hx-biome { display: flex; flex-direction: column; gap: 3px; text-align: left; padding: 8px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: #e8eefc; cursor: pointer; font: inherit; min-height: 44px; }
+.hx-biome strong { font-size: 13.5px; } .hx-biome.on { border-color: var(--acc); background: #22304f; } .hx-biome:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; }
+.hx-wxcard { display: flex; flex-direction: column; gap: 6px; padding: 8px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); } .hx-wxcard.on { border-color: var(--acc); }
+.hx-wxcard canvas { border-radius: 8px; width: 100%; } .hx-between { justify-content: space-between; align-items: center; }
+.hx-wxcard .hx-star { position: static; }

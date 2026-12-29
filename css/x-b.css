@@ -1,0 +1,7 @@
+/* x-b.css - styles of one feature group (see docs/ARCHITECTURE.md) */
+.hx-dot { display: inline-block; width: 14px; height: 14px; border-radius: 50%; border: 2px solid #fff3; vertical-align: middle; flex: none; }
+.hx-prow { display: flex; gap: 10px; align-items: center; padding: 8px 0; border-bottom: 1px solid var(--line); flex-wrap: wrap; } .hx-pinfo { display: flex; flex-direction: column; flex: 1; min-width: 120px; }
+.hx-win { font-size: 20px; font-weight: 800; color: var(--acc); text-align: center; }
+.hx-bracket { display: flex; gap: 14px; overflow-x: auto; padding-bottom: 6px; -webkit-overflow-scrolling: touch; } .hx-bcol { display: flex; flex-direction: column; justify-content: space-around; gap: 10px; min-width: 150px; } .hx-bcol h4 { margin: 0; font-size: 12px; color: var(--mut); text-transform: uppercase; }
+.hx-match { border: 2px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--card); } .hx-match.next { border-color: var(--acc); }
+.hx-slot { display: flex; align-items: center; gap: 6px; padding: 6px 8px; font-size: 13px; } .hx-slot + .hx-slot { border-top: 1px solid var(--line); } .hx-slot.win { background: #2b3f2f; font-weight: 700; } .hx-slot.empty { color: #6f7fa3; font-style: italic; } .hx-slotn { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

@@ -1,0 +1,7 @@
+/* x-c.css - styles of one feature group (see docs/ARCHITECTURE.md) */
+.hx-mission { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; text-align: left; padding: 10px; border-radius: 14px; border: 2px solid var(--line); background: var(--card); color: #e8eefc; font: inherit; cursor: pointer; min-height: 76px; }
+.hx-mission.boss { border-color: #ff8a5c; } .hx-mission.locked { opacity: .5; cursor: default; } .hx-mission:focus-visible { outline: 3px solid var(--acc); outline-offset: 2px; } .hx-mnum { font-size: 11px; color: var(--mut); letter-spacing: .05em; }
+.hx-stars { display: inline-flex; gap: 2px; } .hx-stars svg.off { color: #3a4a6e; } .hx-stars svg.on { color: var(--acc); fill: var(--acc); } .hx-center { display: flex; justify-content: center; padding: 8px 0; }
+.hx-chal { display: flex; flex-direction: column; gap: 6px; padding: 10px 0; border-bottom: 1px solid var(--line); } .hx-chal.ready strong { color: var(--acc); } .hx-chal.claimed { opacity: .6; } .hx-chal .hx-btn, .hx-chal .hx-badge { align-self: flex-start; }
+.hx-ach { display: flex; gap: 10px; padding: 10px 0; border-bottom: 1px solid var(--line); align-items: flex-start; } .hx-achi { width: 34px; height: 34px; border-radius: 10px; background: #0f1830; display: grid; place-items: center; flex: none; color: #5c6f96; } .hx-ach.got .hx-achi { background: #2b3f2f; color: var(--good); }
+.hx-achb { display: flex; flex-direction: column; gap: 3px; flex: 1; min-width: 0; }
